@@ -1,6 +1,6 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/39MNLQBHB6';
-// Ссылка на Telegram-бота с гайдом «7 ошибок в таргетинге». Пока бота нет, кнопки ведут в личный чат с готовым текстом.
-const GUIDE_URL = 'https://t.me/evgenmusl?text=' + encodeURIComponent('Здравствуйте! Хочу гайд «7 ошибок в таргетинге»');
+// Ссылка на Telegram-бота клиента с гайдом «7 ошибок в таргетинге».
+const GUIDE_URL = 'https://t.me/Marmuslim_bot';
 
 (() => {
   const $ = (s, c = document) => c.querySelector(s);

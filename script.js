@@ -303,3 +303,19 @@ const GUIDE_URL = 'https://t.me/Marmuslim_bot';
     });
   }
 })();
+
+// ===== COOKIE-ПЛАШКА =====
+(function () {
+  var KEY = 'evgen_cookie_ok';
+  try { if (localStorage.getItem(KEY)) return; } catch (e) {}
+  var bar = document.createElement('div');
+  bar.className = 'cookie';
+  bar.setAttribute('role', 'dialog');
+  bar.setAttribute('aria-label', 'Использование cookie');
+  bar.innerHTML = '<p>Сайт использует файлы cookie, чтобы работать корректно и запоминать ваш выбор. Продолжая пользоваться сайтом, вы соглашаетесь с этим. Подробнее в <a href="privacy.html#cookie">политике конфиденциальности</a>.</p><button type="button" class="btn btn--primary btn--small">Понятно</button>';
+  document.body.appendChild(bar);
+  bar.querySelector('button').addEventListener('click', function () {
+    try { localStorage.setItem(KEY, '1'); } catch (e) {}
+    if (bar.parentNode) bar.parentNode.removeChild(bar);
+  });
+})();

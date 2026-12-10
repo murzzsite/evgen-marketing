@@ -1,0 +1,24 @@
+{
+  "site": "https://marketolog-ru.ru",
+  "updated": "2026-12-10",
+  "awaiting": [
+    {
+      "slug": "avito-vk-ili-direct-chto-testirovat",
+      "path": "articles/avito-vk-ili-direct-chto-testirovat.md",
+      "title": "Авито, ВКонтакте или Яндекс Директ: что тестировать первым",
+      "description": "Как малому бизнесу выбрать первый рекламный канал: где человек уже ищет услугу, где его нужно заинтересовать и как провести тест без лишних трат.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://marketolog-ru.ru/blog/preview/53b033736dc9/avito-vk-ili-direct-chto-testirovat/"
+    },
+    {
+      "slug": "pochemu-dorozhaet-zayavka-iz-reklamy",
+      "path": "articles/pochemu-dorozhaet-zayavka-iz-reklamy.md",
+      "title": "Заявка из рекламы стала дороже: что проверить по порядку",
+      "description": "Что проверить, когда заявка из таргета или Авито стала дороже: аудиторию, объявление, страницу после клика и обработку обращений.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://marketolog-ru.ru/blog/preview/5b978d877734/pochemu-dorozhaet-zayavka-iz-reklamy/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}

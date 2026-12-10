@@ -1,0 +1,40 @@
+{
+  "siteName": "Евгений Муслимов, маркетолог",
+  "siteUrl": "https://marketolog-ru.ru",
+  "lang": "ru",
+  "repo": "murzzsite/evgen-marketing",
+  "ref": "39MNLQBHB6",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи о рекламе для малого бизнеса: ВКонтакте, Авито, Яндекс Директ.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Евгений Муслимов",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Обсудим вашу рекламу?",
+  "ctaText": "Напишите, что продаёте и где сейчас ищете клиентов.",
+  "ctaButton": "Написать",
+  "ctaUrl": "/#contact",
+  "disclaimer": "",
+  "telegramNotify": true,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/privacy.html"
+  ],
+  "indexNowKey": "7df35032c88427d5444c2a5fd5f6624e",
+  "previewSecret": "5207606deafdb04d",
+  "theme": {
+    "accent": "var(--accent)",
+    "bg": "var(--paper)",
+    "surface": "var(--row)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--muted)",
+    "line": "var(--field)",
+    "accent-soft": "color-mix(in srgb, var(--accent) 10%, #ffffff)"
+  }
+}

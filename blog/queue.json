@@ -1,20 +1,21 @@
 {
   "site": "https://marketolog-ru.ru",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "awaiting": [],
   "scheduled": [
     {
       "slug": "avito-vk-ili-direct-chto-testirovat",
       "title": "Авито, ВКонтакте или Яндекс Директ: что тестировать первым?",
       "date": "2026-12-28"
-    },
-    {
-      "slug": "pochemu-dorozhaet-zayavka-iz-reklamy",
-      "title": "Почему дорожает заявка из рекламы: что проверить по порядку",
-      "date": "2026-12-21"
     }
   ],
   "published": [
+    {
+      "slug": "pochemu-dorozhaet-zayavka-iz-reklamy",
+      "title": "Почему дорожает заявка из рекламы: что проверить по порядку",
+      "url": "https://marketolog-ru.ru/blog/pochemu-dorozhaet-zayavka-iz-reklamy/",
+      "date": "2026-12-21"
+    },
     {
       "slug": "testovyy-mesyats-reklamy-chto-schitat",
       "title": "Тестовый запуск рекламы: какие цифры смотреть",

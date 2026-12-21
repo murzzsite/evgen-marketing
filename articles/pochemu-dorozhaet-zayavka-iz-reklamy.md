@@ -5,7 +5,7 @@ slug: "pochemu-dorozhaet-zayavka-iz-reklamy"
 h1: "Почему дорожает заявка из рекламы: что проверить по порядку"
 category: "Разбор рекламы"
 keywords: [дорожает заявка из рекламы, дорогие заявки в таргете, как снизить цену заявки]
-status: approved
+status: published
 notified: true
 date: 2026-12-21
 ---

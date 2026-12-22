@@ -10,10 +10,10 @@
   <style>
     :root{--ink:#17211c;--acc:#1f5c34;--paper:#fff;--soft:#eff0ea;--line:#d8dfd7;--mut:#55656f;--lime:#e6e89f}
     *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}
-    body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 'Golos Text',system-ui,sans-serif;overflow-wrap:anywhere}
+    body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 'Golos Text',system-ui,sans-serif;overflow-wrap:break-word}
     a{color:var(--acc);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
     .wrap{width:min(100% - 40px,900px);margin:auto}.mast{padding:24px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px}.logo{height:48px;max-width:50%;object-fit:contain;object-position:left}
-    header{padding:46px 0 32px}.intro{max-width:62ch}.eyebrow{font-size:14px;color:var(--acc);font-weight:600;margin:0 0 8px}h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.04;margin:0}h1{font-size:clamp(42px,8vw,72px);max-width:13ch}h2{font-size:clamp(28px,5vw,41px)}p{margin:12px 0}.quick{background:var(--soft);border-left:4px solid var(--acc);padding:16px 20px;margin:18px 0 30px}.quick p{margin:0}.quick strong{color:var(--acc)}
+    header{padding:46px 0 32px}.intro{max-width:62ch}.eyebrow{font-size:14px;color:var(--acc);font-weight:600;margin:0 0 8px}h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.04;margin:0}h1{font-size:clamp(34px,6.3vw,64px);max-width:24ch}h2{font-size:clamp(28px,5vw,41px)}p{margin:12px 0}.quick{background:var(--soft);border-left:4px solid var(--acc);padding:16px 20px;margin:18px 0 30px}.quick p{margin:0}.quick strong{color:var(--acc)}
     .direction{display:grid;grid-template-columns:58px 1fr;gap:14px;border-top:1px solid var(--line);padding:32px 0}.number{font:600 52px/1 'Cormorant Garamond',Georgia,serif;color:var(--acc)}.direction-body{min-width:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:15px 0}.facts p{margin:4px 0}.label{font-weight:600;color:var(--acc);display:block}.contacts{margin:16px 0;padding-left:22px}.contacts li{margin:6px 0}.message{margin-top:22px;background:var(--soft);padding:18px 20px;border-radius:12px}.message .heading{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}.message p{margin-bottom:0}.message button{font:600 14px 'Golos Text',sans-serif;color:var(--ink);border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:10px 14px;cursor:pointer}.message button:hover{background:var(--lime)}.plan{padding:30px 0;border-top:1px solid var(--line)}.plan ol{padding-left:22px}.plan li{margin-bottom:8px}footer{margin-top:12px;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
     @media(max-width:600px){.wrap{width:calc(100% - 32px)}.mast{padding:18px 0}header{padding:30px 0 16px}.direction{grid-template-columns:1fr;gap:9px;padding:25px 0}.number{font-size:36px}.facts{grid-template-columns:1fr;gap:10px}.message{padding:16px}}
   </style>
@@ -26,7 +26,7 @@
     </div>
     <header>
       <p class="eyebrow">Партнёрства · Евгений Муслимов</p>
-      <h1>Три направления для обмена рекомендациями</h1>
+      <h1>С кем обмениваться рекомендациями</h1>
       <p class="intro">Вашим клиентам часто нужны не только рекламные кампании. Кто-то ещё готовит сайт, кто-то теряет обращения из-за отсутствия CRM, кому-то не хватает хороших фото для объявлений. Найдите по одному смежному специалисту и договоритесь о взаимных знакомствах, когда есть подходящая задача.</p>
     </header>
     <div class="quick"><p><strong>С чего начать:</strong> выберите по одному контакту в каждом направлении. Посмотрите 1–2 работы, напишите лично и предложите пробный обмен рекомендациями без обязательств.</p></div>
@@ -41,8 +41,8 @@
           </div>
           <p>Ищите тех, кто делает сайты для услуг, строительных компаний и небольших интернет-магазинов, но не ведёт платную рекламу сам.</p>
           <ul class="contacts">
-            <li><a href="https://diazhukova.ru/" target="_blank" rel="noopener">Диана Жукова</a> — сайты на Tilda для бизнеса и экспертов, портфолио и контакты на сайте.</li>
-            <li><a href="https://natamarkina.ru/" target="_blank" rel="noopener">Наталья Маркина</a> — разработка на Tilda, макеты Figma, контакт в Telegram указан в портфолио.</li>
+            <li><a href="https://diazhukova.ru/" target="_blank" rel="noopener">Диана Жукова</a> - сайты на Tilda для бизнеса и экспертов, портфолио и контакты на сайте.</li>
+            <li><a href="https://natamarkina.ru/" target="_blank" rel="noopener">Наталья Маркина</a> - разработка на Tilda, макеты Figma, контакт в Telegram указан в портфолио.</li>
           </ul>
           <div class="message"><div class="heading"><strong>Сообщение Диане</strong><button type="button">Скопировать</button></div><p class="body">Диана, добрый день! Посмотрел ваше портфолио сайтов для бизнеса. Я Евгений, занимаюсь рекламой во ВКонтакте, на Авито и в Директе. У моих клиентов периодически возникает задача переделать сайт перед запуском. Могу знакомить их с вами, а если к вам после разработки сайта обращаются за рекламой, будем знакомить со мной? Вот мои услуги и кейсы: https://marketolog-ru.ru/</p></div>
         </div>
@@ -57,8 +57,8 @@
           </div>
           <p>Ищите интеграторов amoCRM или Битрикс24 для малого и среднего бизнеса, которые специализируются на обработке заявок.</p>
           <ul class="contacts">
-            <li><a href="https://www.emfy.com/" target="_blank" rel="noopener">Эмфи</a> — внедрение и настройка amoCRM, способы связи на сайте.</li>
-            <li><a href="https://www.amocrm.ru/partners/crm-nastroika" target="_blank" rel="noopener">CRM-nastroika</a> — интегратор из официального каталога amoCRM, настройка воронок и интеграций.</li>
+            <li><a href="https://www.emfy.com/" target="_blank" rel="noopener">Эмфи</a> - внедрение и настройка amoCRM, способы связи на сайте.</li>
+            <li><a href="https://www.amocrm.ru/partners/crm-nastroika" target="_blank" rel="noopener">CRM-nastroika</a> - интегратор из официального каталога amoCRM, настройка воронок и интеграций.</li>
           </ul>
           <div class="message"><div class="heading"><strong>Сообщение команде Эмфи</strong><button type="button">Скопировать</button></div><p class="body">Добрый день! Я Евгений Муслимов, веду рекламу на Авито, во ВКонтакте и Директе. Иногда вижу, что бизнесу пора настроить учёт входящих обращений и воронку, иначе часть заявок теряется. Предлагаю взаимно знакомить подходящих клиентов: я направлю к вам по CRM, вы ко мне по рекламе, когда такая задача есть. Мой сайт с услугами и кейсами: https://marketolog-ru.ru/</p></div>
         </div>
@@ -73,8 +73,8 @@
           </div>
           <p>Ищите специалистов по предметной и коммерческой съёмке, особенно для магазинов и производителей, у которых рекламные задачи возникают регулярно.</p>
           <ul class="contacts">
-            <li><a href="https://fotovant.ru/contact" target="_blank" rel="noopener">FOTOVANT</a> — предметная и каталожная съёмка для бизнеса, контакты студии.</li>
-            <li><a href="https://mediaphoto.ru/" target="_blank" rel="noopener">MediaPhoto</a> — предметная и коммерческая съёмка, работают с компаниями по России.</li>
+            <li><a href="https://fotovant.ru/contact" target="_blank" rel="noopener">FOTOVANT</a> - предметная и каталожная съёмка для бизнеса, контакты студии.</li>
+            <li><a href="https://mediaphoto.ru/" target="_blank" rel="noopener">MediaPhoto</a> - предметная и коммерческая съёмка, работают с компаниями по России.</li>
           </ul>
           <div class="message"><div class="heading"><strong>Сообщение команде FOTOVANT</strong><button type="button">Скопировать</button></div><p class="body">Добрый день! Я Евгений, работаю с рекламой малого бизнеса. У некоторых клиентов есть хорошие товары, но для Авито и ВК не хватает фотографий, которые нормально их показывают. Увидел, что вы занимаетесь предметной и каталожной съёмкой. Предлагаю рекомендовать друг друга, когда такая задача возникает: я направлю к вам за контентом, вы ко мне за рекламой. Мои кейсы: https://marketolog-ru.ru/</p></div>
         </div>

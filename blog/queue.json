@@ -1,7 +1,16 @@
 {
   "site": "https://marketolog-ru.ru",
-  "updated": "2026-12-22",
-  "awaiting": [],
+  "updated": "2026-12-23",
+  "awaiting": [
+    {
+      "slug": "posadochnaya-stranitsa-pered-reklamoy",
+      "path": "articles/posadochnaya-stranitsa-pered-reklamoy.md",
+      "title": "Что проверить на посадочной странице до запуска рекламы",
+      "description": "Клик по объявлению — только первый шаг. Если человеку сложно понять предложение или отправить заявку, рекламный тест не покажет, где именно теряются обращения.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://marketolog-ru.ru/blog/preview/f4cbcd30d380/posadochnaya-stranitsa-pered-reklamoy/"
+    }
+  ],
   "scheduled": [
     {
       "slug": "avito-vk-ili-direct-chto-testirovat",

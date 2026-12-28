@@ -1,6 +1,6 @@
 {
   "site": "https://marketolog-ru.ru",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "awaiting": [
     {
       "slug": "posadochnaya-stranitsa-pered-reklamoy",
@@ -11,14 +11,14 @@
       "preview_url": "https://marketolog-ru.ru/blog/preview/f4cbcd30d380/posadochnaya-stranitsa-pered-reklamoy/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "avito-vk-ili-direct-chto-testirovat",
       "title": "Авито, ВКонтакте или Яндекс Директ: что тестировать первым?",
+      "url": "https://marketolog-ru.ru/blog/avito-vk-ili-direct-chto-testirovat/",
       "date": "2026-12-28"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "pochemu-dorozhaet-zayavka-iz-reklamy",
       "title": "Почему дорожает заявка из рекламы: что проверить по порядку",

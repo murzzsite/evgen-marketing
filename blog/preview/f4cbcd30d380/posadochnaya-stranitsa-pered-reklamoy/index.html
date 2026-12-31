@@ -24,8 +24,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 <link rel="stylesheet" href="/blog/blog.css">
-<link rel="stylesheet" href="/blog/blog.css">
 
+<style>
+@media (max-width: 760px) {
+  .footer .footer__name { white-space: normal; font-size: 10vw; line-height: 1.06; }
+  .header .logo { min-width: 0; flex-shrink: 1; }
+  .header .logo__name { font-size: clamp(18px, 5.5vw, 24px); }
+  .footer .footer__cols { overflow-wrap: anywhere; }
+}
+@media (max-width: 380px) { .footer .footer__cols { grid-template-columns: minmax(0, 1fr); } }
+</style>
 </head>
 <body class="b-page">
 <header class="header" id="header">
@@ -98,7 +106,37 @@
   </div>
   <p class="footer__credits">ИП Муслимов Евгений Ильдусович, ИНН 644912830400. Шахматные фигуры: Колин М. Л. Бернетт (Cburnett), Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/Category:SVG_chess_pieces" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Партия: Пол Морфи против герцога Брауншвейгского и графа Изуара, Париж, 1858. Фотографии, скриншоты кабинетов и сертификат: личный архив Евгения Муслимова. Instagram и Threads принадлежат компании Meta, признанной в России экстремистской организацией и запрещённой.</p>
 </footer>
-<script src="/script.js" defer></script>
+<script data-blog-nav>
+(() => {
+  const year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+  const button = document.getElementById('burger');
+  const nav = document.getElementById('menu');
+  if (!button || !nav) return;
+  button.setAttribute('aria-controls', nav.id);
+  if (!button.hasAttribute('aria-label') && !button.textContent.trim()) button.setAttribute('aria-label', 'Меню');
+  function show(open) {
+    nav.classList.toggle('is-open', open);
+    button.setAttribute('aria-expanded', String(open));
+    button.textContent = open ? 'Закрыть' : 'Меню';
+  }
+  const opened = () => button.getAttribute('aria-expanded') === 'true';
+  button.addEventListener('click', () => show(!opened()));
+  document.addEventListener('click', e => {
+    if (!opened() || button.contains(e.target)) return;
+    if (!nav.contains(e.target) || e.target.closest('a')) show(false);
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && opened()) {
+      show(false);
+      button.focus();
+    }
+  });
+  window.addEventListener('pageshow', () => show(false));
+  window.addEventListener('resize', () => { if (opened() && !button.offsetWidth) show(false); });
+  show(false);
+})();
+</script>
 <!-- Yandex.Metrika counter --><script src="/analytics-consent.js" defer data-hit></script><!-- /Yandex.Metrika counter -->
 
 </body>

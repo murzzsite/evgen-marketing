@@ -267,8 +267,25 @@ const GUIDE_URL = 'https://t.me/Marmuslim_bot';
   // ===== Форма -> Cloudflare Worker -> Telegram =====
   const form = $('#leadForm');
   const status = $('#form-status');
+  let sendingLead = false;
+  async function submitLead(options) {
+    const request = new AbortController();
+    const deadline = setTimeout(() => request.abort(), 15000);
+    sendingLead = true;
+    try {
+      const response = await fetch(LEAD_ENDPOINT, { ...options, signal: request.signal });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const receipt = await response.json();
+      if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
+    } finally {
+      clearTimeout(deadline);
+      sendingLead = false;
+    }
+  }
+
   form?.addEventListener('submit', async e => {
     e.preventDefault();
+    if (sendingLead) return;
     {
       const fields = e.currentTarget.elements;
       if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
@@ -308,18 +325,17 @@ const GUIDE_URL = 'https://t.me/Marmuslim_bot';
     btn.disabled = true;
     btn.textContent = 'Отправляю...';
     try {
-      const resp = await fetch(LEAD_ENDPOINT, {
+      await submitLead({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(withChecklistSource(payload)),
       });
-      if (!resp.ok) throw new Error('HTTP ' + resp.status);
       status.textContent = 'Заявка отправлена. Отвечу в ближайшее время.';
       form.reset();
       autoComment = '';
     } catch (err) {
       console.error(err);
-      status.textContent = 'Не отправилось. Напишите в Telegram: @evgenmusl.';
+      status.textContent = 'Не удалось подтвердить отправку. Данные остались в форме. Напишите в Telegram: @evgenmusl.';
     } finally {
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 2500);
     }

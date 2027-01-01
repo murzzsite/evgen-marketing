@@ -27,11 +27,34 @@ details{margin:8px 0}summary{cursor:pointer;font-weight:600}.cover{display:none}
 footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;color:var(--mut);font-size:14px}
 @media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}.grid.one{grid-template-columns:1fr}.grid.small{grid-template-columns:repeat(3,1fr)}.post{grid-template-columns:1fr}}
 @media print{nav,.msg button,video,.vids,.noprint,.btn{display:none}body{max-width:none;padding:0;font-size:12.5px}.cover{display:block;break-after:page}.cover img{width:100%;height:268mm;object-fit:cover;display:block}h2{break-before:page;margin-top:0}h3{break-after:avoid}.msg,.post,img,tr,.card{break-inside:avoid}.post{grid-template-columns:36% 1fr}.grid{grid-template-columns:repeat(3,1fr)}.grid.one{grid-template-columns:1fr}.sheet{max-width:360px}}
-</style></head><body><img class="logo" src="logo.png" alt="Евгений Муслимов, маркетолог">
+</style><style>#journal{margin:28px 0;padding:18px 0 0;border-top:3px solid var(--journal-tone);font:inherit;color:#192631;overflow-wrap:anywhere;scroll-margin-top:74px}
+#journal *{box-sizing:border-box}
+#journal h2{color:#192631;font-size:clamp(22px,4vw,27px);line-height:1.2;padding:0;border:0;margin:0 0 10px}
+#journal .jc-row{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap;justify-content:space-between}
+#journal .jc-row>a{font-weight:600;font-size:15px;line-height:1.4;display:inline}
+#journal .jc-tip{font-size:16px;line-height:1.5;color:#354657;margin:8px 0 16px}
+#journal a{color:var(--journal-tone);text-decoration:underline;text-underline-offset:3px;white-space:normal;line-height:1.42;background:none;display:inline;padding:0;overflow-wrap:anywhere}
+#journal details{margin:8px 0;padding:0;background:#fff;border:1px solid #d5dfe6;border-radius:10px}
+#journal summary{display:list-item;padding:14px;cursor:pointer;font-size:17px;font-weight:650;line-height:1.4;color:#172734}
+#journal summary::marker{color:var(--journal-tone)}
+#journal ol{list-style:none;padding:0 14px;margin:0}
+#journal li{padding:14px 0;margin:0;display:grid;grid-template-columns:minmax(0,1fr) max-content;gap:8px 12px;border:0;border-top:1px solid #e0e6ea;line-height:1.46;align-items:center;color:#283848;font-size:16px;background:none;border-radius:0;box-shadow:none}
+#journal li:before{display:none}
+#journal time{font-weight:500;display:block;font-size:14px;color:#526373;margin:0 0 6px}
+#journal .jc-name{min-width:0;flex:1}
+#journal .jc-button{font:inherit;font-weight:600;font-size:14px;line-height:1.2;position:static;display:inline-block;background:var(--journal-tone);border:0;border-radius:8px;padding:10px 13px;margin:0;color:white;min-height:44px;max-width:100%;width:auto;cursor:pointer;white-space:normal}
+#journal .jc-button:focus-visible,#journal summary:focus-visible,#journal a:focus-visible{outline:2px solid #175995;outline-offset:3px}
+#journal input{width:100%;min-height:44px;grid-column:1/-1;font:inherit;border:1px solid #728494;padding:6px}
+#journal .jc-caption{padding:0 14px 10px;font-size:15px;color:#495967;margin:0}
+#journal .jc-status{font-size:14px;line-height:1.5;color:#4a5861;margin:8px 2px}
+#journal .jc-status:empty{display:none}
+@media(max-width:575px){#journal li{grid-template-columns:minmax(0,1fr)}#journal .jc-button{justify-self:start}}
+@media print{#journal .jc-button{display:none}}#journal{min-width:0;max-width:100%;background:#fff;color:#192631;padding:clamp(12px,3vw,22px);border-radius:8px}#journal .jc-name{min-width:0;overflow-wrap:anywhere}#journal li{max-width:100%}#journal details{margin-bottom:10px}#journal .jc-name a{line-height:1.55}#journal summary{line-height:1.4}#journal input{width:100%;min-width:0}#journal .jc-status:empty{display:none}</style></head><body><img class="logo" src="logo.png" alt="Евгений Муслимов, маркетолог">
 <h1 data-cap="Это ваша страница: здесь всё по пакету. Покажу за минуту.">Евгений, ваши материалы</h1><div style="display:block;box-sizing:border-box;position:relative;max-width:100%;margin:18px auto;padding:16px 18px;font:16px/1.5 system-ui,sans-serif;text-align:left;background:#f3f6f5;color:#142d32;border-inline-start:4px solid #1f5c34"><a href="start31/" style="display:inline;color:#124c57;background:none;text-decoration:underline;text-underline-offset:3px;font-weight:700;white-space:normal">План публикаций на четыре недели ↗</a><div style="font-size:15px;margin-top:4px;color:#34484d">12 карточек и подписей, объявления для Директа и ВК, расчёт бюджета</div></div><p style="font:600 16px/1.6 system-ui,sans-serif;overflow-wrap:anywhere;margin:14px 0"><a href="max-2027.html">Подборка каналов MAX и тексты</a> · <a href="max-2027.pdf">Скачать PDF</a> · <a href="../podgotovka.html">Памятка для клиентов</a></p>
 <p><a href="zayavki.html">Ссылки, тексты и QR для сбора заявок</a></p><p class="mut"><a href="status-2026-12-23.html"><strong>Сверка пакета: готовые работы и очередь статей на 23.12</strong></a></p><p>Здесь всё по пакету «Стандарт»: скрипты, презентация, первые сообщения, посты и картинки с вашими ценами и кейсами с сайта. Всё сразу делать не нужно, начните с трёх пунктов ниже.</p>
 <nav><a href="#karty">Карты и сайт</a><a href="#razbor">Распаковка</a><a href="#soc">Соцсети</a><a href="#prod">Продажи</a><a href="#dalshe">Что дальше</a></nav>
 <div class="first" data-cap="Сначала сделайте вот это, остальное потом."><h3>С чего начать</h3><ol><li>Отправьте презентацию одному человеку, который недавно спрашивал про рекламу.</li><li>Выложите первый пост в канал: картинка и текст уже готовы.</li><li>Прочитайте скрипты и поправьте там, где вы говорите иначе.</li></ol></div>
+<section id="journal" style="--journal-tone:#334487" aria-label="Статьи блога"><div class="jc-row"><h2>Статьи</h2><a href="../blog/" target="_blank" rel="noopener">Открыть блог ↗</a></div><p class="jc-tip">Если клиент выбирает площадку, отправьте сравнение Авито, ВКонтакте и Директа. Если кампания уже идёт, начните со статьи о росте стоимости заявки.</p><div data-papers><details open><summary>Опубликовано · 3</summary><ol><li><div class="jc-name"><a href="https://marketolog-ru.ru/blog/avito-vk-ili-direct-chto-testirovat/" target="_blank" rel="noopener">Авито, ВКонтакте или Яндекс Директ: что тестировать первым?</a></div></li><li><div class="jc-name"><a href="https://marketolog-ru.ru/blog/pochemu-dorozhaet-zayavka-iz-reklamy/" target="_blank" rel="noopener">Почему дорожает заявка из рекламы: что проверить по порядку</a></div></li><li><div class="jc-name"><a href="https://marketolog-ru.ru/blog/testovyy-mesyats-reklamy-chto-schitat/" target="_blank" rel="noopener">Тестовый запуск рекламы: какие цифры смотреть</a></div></li></ol></details></div><div class="jc-status" role="status"></div></section>
 <h2 id="karty" data-cap="Здесь вопросы и ответы для сайта и ответы на отзывы.">Сайт и отзывы</h2>
 
 <h3>Тексты для карточек на картах</h3><div class="msg"><b class="lb">Название</b><span class="body">Евгений Муслимов, маркетолог</span></div><div class="msg"><b class="lb">Рубрика</b><span class="body">Рекламные услуги</span></div><div class="msg"><b class="lb">Описание</b><span class="body">Настройка и ведение рекламы во ВКонтакте, на Авито и в Яндекс Директе для малого бизнеса. Тестовый месяц 20 000 ₽, дальше 25 000 ₽ в месяц за канал, бюджет отдельно. Работаю по всей России.</span></div><div class="msg"><b class="lb">Услуги</b><span class="body">Таргет ВКонтакте: 25 000 ₽<br>Авито: профиль и объявления: 25 000 ₽<br>Авито Ads: 25 000 ₽<br>Яндекс Директ: 25 000 ₽<br>Тестовый месяц: 20 000 ₽</span></div>
@@ -74,5 +97,59 @@ footer{margin-top:50px;border-top:1px solid var(--line);padding-top:14px;color:v
 <h3>Прайс картинкой</h3><p class="mut">Удобно отправить в переписке.</p><div class="sheet"><div class="grid one"><a href="price.jpg" target="_blank"><img src="price.jpg" loading="lazy" alt=""></a></div></div>
 <h2 id="dalshe" data-cap="Что будет дальше и что нужно от вас. Вопросы пишите в наш чат.">Что дальше</h2>
 <h3>Что нужно от вас</h3><ul><li>Прочитайте «Вопросы и ответы» и Распаковку. Если что-то сказано не вашими словами, напишите, поправим.</li><li>Разрешение клиентов, если захотите называть их по именам.</li><li>Одно ваше деловое фото в хорошем качестве (больше 1000 точек по ширине).</li></ul>
-<h3>Что ещё впереди</h3><ul><li>Статьи для блога пришлём вам на согласование.</li><li>Отчёт примерно через месяц после настройки: что видно в поиске и что делать дальше.</li></ul><footer>Евгений Муслимов, маркетолог · +7 906 317-53-93 · <a href="https://marketolog-ru.ru">marketolog-ru.ru</a></footer><script>document.querySelectorAll('.msg').forEach(m=>{const b=document.createElement('button');b.type='button';b.textContent='Скопировать';b.onclick=async()=>{const t=m.querySelector('.body').innerText;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Скопировано';setTimeout(()=>b.textContent='Скопировать',1500)};m.appendChild(b)})</script>
-<script>(function(){var g=i=>document.getElementById(i);if(!g('cb'))return;function f(){var b=+g('cb').value,c=+g('cc').value,v=+g('cv').value,k=c>0?b/c:0,z=k*v/100;g('o1').textContent=Math.round(k);g('o2').textContent=z?(z<1?'меньше одной':Math.round(z)):0;g('o3').textContent=z?Math.round(b/z).toLocaleString('ru-RU')+' ₽':'нет данных'}['cb','cc','cv'].forEach(i=>g(i).oninput=f);f()})()</script></body></html>
+<h3>Что ещё впереди</h3><ul><li>Материалы для клиентов собраны в разделе «Статьи». Замечания по текстам можно передать в чате.</li><li>Отчёт примерно через месяц после настройки: что видно в поиске и что делать дальше.</li></ul><footer>Евгений Муслимов, маркетолог · +7 906 317-53-93 · <a href="https://marketolog-ru.ru">marketolog-ru.ru</a></footer><script>document.querySelectorAll('.msg').forEach(m=>{const b=document.createElement('button');b.type='button';b.textContent='Скопировать';b.onclick=async()=>{const t=m.querySelector('.body').innerText;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}b.textContent='Скопировано';setTimeout(()=>b.textContent='Скопировать',1500)};m.appendChild(b)})</script>
+<script>(function(){var g=i=>document.getElementById(i);if(!g('cb'))return;function f(){var b=+g('cb').value,c=+g('cc').value,v=+g('cv').value,k=c>0?b/c:0,z=k*v/100;g('o1').textContent=Math.round(k);g('o2').textContent=z?(z<1?'меньше одной':Math.round(z)):0;g('o3').textContent=z?Math.round(b/z).toLocaleString('ru-RU')+' ₽':'нет данных'}['cb','cc','cv'].forEach(i=>g(i).oninput=f);f()})()</script><script>(()=>{
+ const sec=document.querySelector('#journal'),list=sec.querySelector('[data-papers]'),notice=sec.querySelector('.jc-status');
+ const blog=new URL('../blog/',document.baseURI);const allowed=new Set(Array.from(sec.querySelectorAll('a[href*="/blog/preview/"]'),a=>a.href));
+ function safe(raw,preview=false){
+  if(typeof raw!=='string')return '';
+  try{const a=new URL(raw,document.baseURI);
+   if(a.origin!==blog.origin||!a.href.startsWith(blog.href)||a.hash||a.search)return '';
+   const path=a.pathname.slice(blog.pathname.length);
+   if(preview)return /^preview\/[\w-]+\/[\w-]+\/$/.test(path)?a.href:'';
+   return /^[\w-]+\/$/.test(path)&&path!=='preview/'?a.href:'';
+  }catch{return ''}
+ }
+ function make(tag,s,c){const el=document.createElement(tag);if(s)el.textContent=s;if(c)el.className=c;return el}
+ function row(a,allowCopy){
+   const item=make('li'),text=make('div',null,'jc-name');
+   const link=make('a',a.title);link.href=a.url;link.target='_blank';link.rel='noopener';text.append(link);item.append(text);
+   if(allowCopy){
+    const btn=make('button','Скопировать ссылку','jc-button');btn.type='button';btn.setAttribute('aria-label','Скопировать ссылку. '+a.title);
+    btn.onclick=async()=>{
+      item.querySelector('input')?.remove();
+      try{await navigator.clipboard.writeText(a.url);btn.textContent='Скопировано';setTimeout(()=>btn.textContent='Скопировать ссылку',1800);}
+      catch{const box=make('input');box.value=a.url;box.readOnly=true;box.setAttribute('aria-label','Ссылка для ручного копирования');item.append(box);box.focus();box.select();btn.textContent='Скопировать вручную'}
+    };item.append(btn);
+   }
+   return item;
+ }
+ function section(label,items,open=false,tip=''){
+   const part=make('details');part.open=open;part.append(make('summary',label+' · '+items.length));
+   if(tip)part.append(make('p',tip,'jc-caption'));
+   const ol=make('ol');ol.append(...items);part.append(ol);return part
+ }
+ function paint(data){
+   const keys=['published','awaiting','scheduled'];
+   if(!keys.every(k=>Array.isArray(data[k])&&data[k].every(a=>typeof a.title==='string'&&a.title.trim())))throw Error();
+   const pub=data.published.map(a=>({title:a.title,url:safe(a.url)}));
+   if(!pub.length||pub.some(a=>!a.url)||new Set(pub.map(a=>a.url)).size!==pub.length)throw Error();
+   const parts=[section('Опубликовано',pub.map(a=>row(a,true)),pub.length<=4||sec.hasAttribute('data-full'))];
+   if(data.scheduled.length){
+    const planned=data.scheduled.slice().sort((x,y)=>String(x.date).localeCompare(String(y.date))).map(a=>{
+      let li=make('li'),label=make('div',a.title,'jc-name');
+      if(/^\d{4}-\d\d-\d\d$/.test(a.date)){let w=make('time',a.date.split('-').reverse().join('.'));w.dateTime=a.date;label.prepend(w)}
+      li.append(label);return li});
+    parts.push(section('В плане',planned,false,'Даты предварительные. Ссылки появятся после выхода статей.'));
+   }
+   if(data.awaiting.length){
+    const review=data.awaiting.map(a=>{
+     if(allowed.has(a.preview_url)){const addr=safe(a.preview_url,true);if(addr)return row({url:addr,title:a.title},false)}
+     const li=make('li');li.append(make('div',a.title,'jc-name'));return li;
+    });
+    parts.push(section('На проверке',review,false,'Эти тексты ещё не опубликованы. Замечания можно передать в рабочем чате.'));
+   }
+   list.replaceChildren(...parts);const total=document.querySelector('[data-articles-count]');if(total)total.textContent=String(pub.length)
+ }
+ fetch(new URL('queue.json',blog),{cache:'no-store',credentials:'omit'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(paint).catch(()=>{notice.textContent='Не удалось загрузить очередь. Актуальный список публикаций можно открыть в блоге.'});
+})();</script></body></html>
